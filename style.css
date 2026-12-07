@@ -10,6 +10,8 @@
   --good:#4ade80;
   --even:#fbbf24;
   --bad:#f87171;
+  --terrible:#8b949e;
+  --great:#ff8ad8;
   --star:#ffd166;
 }
 
@@ -176,6 +178,26 @@ html,body{
 .badge.good{color:var(--good);border-color:rgba(74,222,128,.35);}
 .badge.even{color:var(--even);border-color:rgba(251,191,36,.35);}
 .badge.bad{color:var(--bad);border-color:rgba(248,113,113,.35);}
+.badge.terrible{color:var(--terrible);border-color:rgba(139,148,158,.4);background:rgba(139,148,158,.08);}
+.badge.great{color:var(--great);border-color:rgba(255,138,216,.45);background:rgba(255,138,216,.08);}
+.badge.sub{font-weight:500;color:var(--text-dim);display:inline-flex;align-items:center;gap:5px;}
+.badge.sub .bs{color:var(--star);letter-spacing:1px;}
+.badge.sub .dim{color:#6b7787;}
+.badge.sub .rank{font-weight:700;padding:0 5px;border-radius:4px;}
+.badge.sub .rank.g{color:var(--good);background:rgba(74,222,128,.12);}
+.badge.sub .rank.r{color:var(--bad);background:rgba(248,113,113,.12);}
+
+.sublabel{
+  font-size:12px;
+  font-weight:700;
+  color:var(--accent);
+  margin:16px 0 8px;
+  padding-bottom:5px;
+  border-bottom:1px dashed var(--line);
+}
+.sublabel:first-child{margin-top:0;}
+.rankinput{min-width:90px;width:100px !important;}
+.btn.small.del{padding:2px 8px;font-size:11px;align-self:center;}
 .badge.stars{color:var(--star);letter-spacing:2px;}
 
 .draftbar{

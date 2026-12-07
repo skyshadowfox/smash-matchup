@@ -1,15 +1,17 @@
 /* ============================================================
-   大乱斗 SP 对位笔记 — 数据文件
+   大乱斗 SP 对位笔记 — 数据文件 v2
    共 87 名斗士。
 
-   修改文字有两种办法：
-   1) 在页面上点「编辑」，改完点「保存到浏览器」，再点「导出」下载 data.js 覆盖本文件。
-   2) 直接用记事本打开本文件改，改完刷新网页。
-
    字段说明：
-   matchup  "good" 优势 / "even" 五五开 / "bad" 劣势 / "" 未评
-   stars    棘手度 0~5，0 表示未评
-   icon     角色图标相对路径，留空则不显示
+   matchup    great 大优 / good 优势 / even 五五开 / bad 劣势 / terrible 大劣 / "" 未评
+   stars      棘手度 0~5
+   recovery/combo:
+     stars      星级 0~5
+     rank       自填评级文字
+     rankColor  "green" 或 "red"
+   think      立回思路 { main, ranges[3], percents[3] }
+   defenses   防招（数组，每条一个字符串）
+   icon       图标相对路径
    ============================================================ */
 
 window.SMASH_DATA = [
@@ -27,42 +29,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/mario.png"
+    "icon": "icons/mario.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "donkey-kong",
@@ -78,42 +90,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/donkey_kong.png"
+    "icon": "icons/donkey_kong.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "link",
@@ -129,42 +151,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/link.png"
+    "icon": "icons/link.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "samus",
@@ -180,42 +212,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/samus.png"
+    "icon": "icons/samus.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "dark-samus",
@@ -231,42 +273,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/dark_samus.png"
+    "icon": "icons/dark_samus.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "yoshi",
@@ -282,42 +334,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/yoshi.png"
+    "icon": "icons/yoshi.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "kirby",
@@ -333,42 +395,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/kirby.png"
+    "icon": "icons/kirby.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "fox",
@@ -384,42 +456,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/fox.png"
+    "icon": "icons/fox.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "pikachu",
@@ -435,42 +517,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/pikachu.png"
+    "icon": "icons/pikachu.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "luigi",
@@ -486,42 +578,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/luigi.png"
+    "icon": "icons/luigi.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "ness",
@@ -537,42 +639,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/ness.png"
+    "icon": "icons/ness.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "captain-falcon",
@@ -588,42 +700,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/captain_falcon.png"
+    "icon": "icons/captain_falcon.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "jigglypuff",
@@ -639,42 +761,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/jigglypuff.png"
+    "icon": "icons/jigglypuff.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "peach",
@@ -690,42 +822,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/peach.png"
+    "icon": "icons/peach.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "daisy",
@@ -741,42 +883,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/daisy.png"
+    "icon": "icons/daisy.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "bowser",
@@ -792,42 +944,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/bowser.png"
+    "icon": "icons/bowser.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "ice-climbers",
@@ -843,42 +1005,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/ice_climbers.png"
+    "icon": "icons/ice_climbers.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "sheik",
@@ -894,42 +1066,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/sheik.png"
+    "icon": "icons/sheik.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "zelda",
@@ -945,42 +1127,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/zelda.png"
+    "icon": "icons/zelda.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "dr-mario",
@@ -996,42 +1188,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/dr_mario.png"
+    "icon": "icons/dr_mario.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "pichu",
@@ -1047,42 +1249,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/pichu.png"
+    "icon": "icons/pichu.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "falco",
@@ -1098,42 +1310,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/falco.png"
+    "icon": "icons/falco.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "marth",
@@ -1149,42 +1371,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/marth.png"
+    "icon": "icons/marth.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "lucina",
@@ -1200,42 +1432,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/lucina.png"
+    "icon": "icons/lucina.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "young-link",
@@ -1251,42 +1493,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/young_link.png"
+    "icon": "icons/young_link.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "ganondorf",
@@ -1302,42 +1554,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/ganondorf.png"
+    "icon": "icons/ganondorf.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "mewtwo",
@@ -1353,42 +1615,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/mewtwo.png"
+    "icon": "icons/mewtwo.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "roy",
@@ -1404,42 +1676,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/roy.png"
+    "icon": "icons/roy.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "chrom",
@@ -1455,42 +1737,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/chrom.png"
+    "icon": "icons/chrom.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "mr-game-watch",
@@ -1506,42 +1798,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/mr_game_and_watch.png"
+    "icon": "icons/mr_game_and_watch.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "meta-knight",
@@ -1557,42 +1859,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/meta_knight.png"
+    "icon": "icons/meta_knight.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "pit",
@@ -1608,42 +1920,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/pit.png"
+    "icon": "icons/pit.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "dark-pit",
@@ -1659,42 +1981,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/dark_pit.png"
+    "icon": "icons/dark_pit.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "zero-suit-samus",
@@ -1710,42 +2042,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/zero_suit_samus.png"
+    "icon": "icons/zero_suit_samus.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "wario",
@@ -1761,42 +2103,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/wario.png"
+    "icon": "icons/wario.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "snake",
@@ -1812,42 +2164,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/snake.png"
+    "icon": "icons/snake.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "ike",
@@ -1863,42 +2225,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/ike.png"
+    "icon": "icons/ike.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "pokemon-trainer",
@@ -1914,42 +2286,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/pokemon_trainer.png"
+    "icon": "icons/pokemon_trainer.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "diddy-kong",
@@ -1968,47 +2350,57 @@ window.SMASH_DATA = [
       "note": "能摆香蕉的平台反而对你不利，所以平台少一点比较稳。但终点会让他的飞行道具打中。"
     },
     "recovery": {
-      "level": "普通",
-      "note": "他上B悬停回来的形态很好读。但扔完香蕉再回场就很难追，所以不要到台外，在崖上等。"
+      "level": "",
+      "note": "他上B悬停回来的形态很好读。但扔完香蕉再回场就很难追，所以不要到台外，在崖上等。",
+      "stars": 0,
+      "rank": "普通",
+      "rankColor": "green"
     },
     "combo": {
-      "level": "简单",
-      "note": "他是轻量级，容易浮起来。空前→上强→空上能接上，百分比涨得很快。"
+      "level": "",
+      "note": "他是轻量级，容易浮起来。空前→上强→空上能接上，百分比涨得很快。",
+      "stars": 0,
+      "rank": "简单",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": "在他捡到香蕉之前压。被捡到就先拉开距离，引他投掷。"
-      },
-      {
-        "k": "中距离",
-        "v": "提防香蕉投掷和NB。不要在空中停住。"
-      },
-      {
-        "k": "远距离",
-        "v": "他的NB花生枪可以吸。但与其等他打再吸，不如直接压上去更快。"
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": "连招能一口气拉开差距的区间。这段不攒伤害，后面会很难受。"
-      },
-      {
-        "k": "中百分比",
-        "v": "提防踩香蕉晕眩→S的固定套路。站位上绝对不要踩到。"
-      },
-      {
-        "k": "高百分比",
-        "v": "空上和上S的击杀带。踩到香蕉就死了，脚下一定要看。"
-      }
-    ],
     "cautions": [
       "踩到香蕉会僵直，然后直接被S击杀。脚下要一直确认。",
       "香蕉可以捡起来扔回去。被捡走的一方是亏的，所以他放下之后要尽早处理掉。",
       "NB花生枪能吸，但吸收途中会被人从侧面切入。不要多用。"
     ],
-    "icon": "icons/diddy_kong.png"
+    "icon": "icons/diddy_kong.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": "在他捡到香蕉之前压。被捡到就先拉开距离，引他投掷。"
+        },
+        {
+          "k": "中距离",
+          "v": "提防香蕉投掷和NB。不要在空中停住。"
+        },
+        {
+          "k": "远距离",
+          "v": "他的NB花生枪可以吸。但与其等他打再吸，不如直接压上去更快。"
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": "连招能一口气拉开差距的区间。这段不攒伤害，后面会很难受。"
+        },
+        {
+          "k": "中百分比",
+          "v": "提防踩香蕉晕眩→S的固定套路。站位上绝对不要踩到。"
+        },
+        {
+          "k": "高百分比",
+          "v": "空上和上S的击杀带。踩到香蕉就死了，脚下一定要看。"
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "lucas",
@@ -2024,42 +2416,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/lucas.png"
+    "icon": "icons/lucas.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "sonic",
@@ -2075,42 +2477,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/sonic.png"
+    "icon": "icons/sonic.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "king-dedede",
@@ -2126,42 +2538,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/king_dedede.png"
+    "icon": "icons/king_dedede.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "pikmin-olimar",
@@ -2177,42 +2599,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/olimar.png"
+    "icon": "icons/olimar.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "lucario",
@@ -2228,42 +2660,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/lucario.png"
+    "icon": "icons/lucario.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "r-o-b",
@@ -2279,42 +2721,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/rob.png"
+    "icon": "icons/rob.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "toon-link",
@@ -2330,42 +2782,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/toon_link.png"
+    "icon": "icons/toon_link.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "wolf",
@@ -2381,42 +2843,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/wolf.png"
+    "icon": "icons/wolf.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "villager",
@@ -2432,42 +2904,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/villager.png"
+    "icon": "icons/villager.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "mega-man",
@@ -2483,42 +2965,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/mega_man.png"
+    "icon": "icons/mega_man.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "wii-fit-trainer",
@@ -2534,42 +3026,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/wii_fit_trainer.png"
+    "icon": "icons/wii_fit_trainer.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "rosalina-luma",
@@ -2585,42 +3087,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/rosalina.png"
+    "icon": "icons/rosalina.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "little-mac",
@@ -2636,42 +3148,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/little_mac.png"
+    "icon": "icons/little_mac.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "greninja",
@@ -2687,42 +3209,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/greninja.png"
+    "icon": "icons/greninja.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "mii-brawler",
@@ -2738,42 +3270,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/mii_brawler.png"
+    "icon": "icons/mii_brawler.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "mii-swordfighter",
@@ -2789,42 +3331,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/mii_swordfighter.png"
+    "icon": "icons/mii_swordfighter.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "mii-gunner",
@@ -2840,42 +3392,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/mii_gunner.png"
+    "icon": "icons/mii_gunner.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "palutena",
@@ -2891,42 +3453,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/palutena.png"
+    "icon": "icons/palutena.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "pac-man",
@@ -2942,42 +3514,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/pac_man.png"
+    "icon": "icons/pac_man.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "robin",
@@ -2993,42 +3575,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/robin.png"
+    "icon": "icons/robin.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "shulk",
@@ -3044,42 +3636,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/shulk.png"
+    "icon": "icons/shulk.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "bowser-jr",
@@ -3095,42 +3697,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/bowser_jr.png"
+    "icon": "icons/bowser_jr.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "duck-hunt",
@@ -3146,42 +3758,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/duck_hunt.png"
+    "icon": "icons/duck_hunt.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "ryu",
@@ -3197,42 +3819,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/ryu.png"
+    "icon": "icons/ryu.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "ken",
@@ -3248,42 +3880,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/ken.png"
+    "icon": "icons/ken.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "cloud",
@@ -3304,47 +3946,57 @@ window.SMASH_DATA = [
       "note": "想要有平台。终点系会让他的飞行道具和长手距差合更容易打中，尽量避开。"
     },
     "recovery": {
-      "level": "普通",
-      "note": "上B距离很长，但横向移动很直白。与其把他逼到台外再深追，不如在崖边等他上B的启动帧更稳。"
+      "level": "",
+      "note": "上B距离很长，但横向移动很直白。与其把他逼到台外再深追，不如在崖边等他上B的启动帧更稳。",
+      "stars": 0,
+      "rank": "普通",
+      "rankColor": "green"
     },
     "combo": {
-      "level": "普通",
-      "note": "中百分比时 空前→上强 的衔接比较容易进。他是重量级，收尾别指望空上，靠横S的读更现实。"
+      "level": "",
+      "note": "中百分比时 空前→上强 的衔接比较容易进。他是重量级，收尾别指望空上，靠横S的读更现实。",
+      "stars": 0,
+      "rank": "普通",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": "用下强和冲刺攻击压上去。他出手快的招会打断你，所以基本思路是等他用完招再确定反击。"
-      },
-      {
-        "k": "中距离",
-        "v": "用横强和空后推线。不要踏进他空前的判定范围。"
-      },
-      {
-        "k": "远距离",
-        "v": "让他打NB然后吸掉，或者用翻滚穿过去。跟他对着放会被打。"
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": "上抛→空前 攒伤害。不要硬拉长连招。"
-      },
-      {
-        "k": "中百分比",
-        "v": "上强→空前→上B，可以一路带到拦截回场。把他在崖边压住。"
-      },
-      {
-        "k": "高百分比",
-        "v": "上S和空上的击杀带。要提防他的空前，切入只用单发。"
-      }
-    ],
     "cautions": [
       "他空前的判定很强，你甩空后有时会直接输。甩之前先确认距离。",
       "在崖边被他上B（攀崖斩）打出来，拦截就落空了。不要离崖太远。",
       "NB可以吸，但吸收途中会吃横S。只有他硬直很长的时候才吸。"
     ],
-    "icon": "icons/cloud.png"
+    "icon": "icons/cloud.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": "用下强和冲刺攻击压上去。他出手快的招会打断你，所以基本思路是等他用完招再确定反击。"
+        },
+        {
+          "k": "中距离",
+          "v": "用横强和空后推线。不要踏进他空前的判定范围。"
+        },
+        {
+          "k": "远距离",
+          "v": "让他打NB然后吸掉，或者用翻滚穿过去。跟他对着放会被打。"
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": "上抛→空前 攒伤害。不要硬拉长连招。"
+        },
+        {
+          "k": "中百分比",
+          "v": "上强→空前→上B，可以一路带到拦截回场。把他在崖边压住。"
+        },
+        {
+          "k": "高百分比",
+          "v": "上S和空上的击杀带。要提防他的空前，切入只用单发。"
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "corrin",
@@ -3360,42 +4012,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/corrin.png"
+    "icon": "icons/corrin.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "bayonetta",
@@ -3411,42 +4073,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/bayonetta.png"
+    "icon": "icons/bayonetta.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "inkling",
@@ -3462,42 +4134,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/inkling.png"
+    "icon": "icons/inkling.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "ridley",
@@ -3513,42 +4195,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/ridley.png"
+    "icon": "icons/ridley.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "simon",
@@ -3564,42 +4256,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/simon.png"
+    "icon": "icons/simon.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "richter",
@@ -3615,42 +4317,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/richter.png"
+    "icon": "icons/richter.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "king-k-rool",
@@ -3666,42 +4378,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/king_k_rool.png"
+    "icon": "icons/king_k_rool.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "isabelle",
@@ -3717,42 +4439,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/isabelle.png"
+    "icon": "icons/isabelle.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "incineroar",
@@ -3768,42 +4500,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/incineroar.png"
+    "icon": "icons/incineroar.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "piranha-plant",
@@ -3819,42 +4561,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/piranha_plant.png"
+    "icon": "icons/piranha_plant.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "joker",
@@ -3870,42 +4622,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/joker.png"
+    "icon": "icons/joker.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "hero",
@@ -3921,42 +4683,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/hero.png"
+    "icon": "icons/hero.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "banjo-kazooie",
@@ -3972,42 +4744,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/banjo_and_kazooie.png"
+    "icon": "icons/banjo_and_kazooie.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "terry",
@@ -4023,42 +4805,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/terry.png"
+    "icon": "icons/terry.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "byleth",
@@ -4074,42 +4866,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/byleth.png"
+    "icon": "icons/byleth.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "min-min",
@@ -4125,42 +4927,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/min_min.png"
+    "icon": "icons/min_min.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "steve",
@@ -4180,47 +4992,57 @@ window.SMASH_DATA = [
       "note": "他一旦搭起台子你就彻底被困死。选平台少的终点系。"
     },
     "recovery": {
-      "level": "困难",
-      "note": "放方块加上鞘翅，回场路线完全读不出来。就算把他逼到台外也要按他会回来打，优先在崖边等他。"
+      "level": "",
+      "note": "放方块加上鞘翅，回场路线完全读不出来。就算把他逼到台外也要按他会回来打，优先在崖边等他。",
+      "stars": 0,
+      "rank": "困难",
+      "rankColor": "green"
     },
     "combo": {
-      "level": "困难",
-      "note": "他是重量级而且落得快，空前→上强很难接上。靠单发切入和确定反击来打。"
+      "level": "",
+      "note": "他是重量级而且落得快，空前→上强很难接上。靠单发切入和确定反击来打。",
+      "stars": 0,
+      "rank": "困难",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": "在他放台子之前压上去。他在放置动作中有硬直，这时甩必定命中的招。"
-      },
-      {
-        "k": "中距离",
-        "v": "提防铁块和铁砧的投掷。不要在空中停留，在地面上拉距离。"
-      },
-      {
-        "k": "远距离",
-        "v": "他挖矿的硬直是最大的机会。但放下TNT之后的爆破要注意。"
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": "一边拆台子一边压。舍不得拆的工夫，局势会一口气变差。"
-      },
-      {
-        "k": "中百分比",
-        "v": "吃到爆破基本是秒杀级。TNT一放下，第一优先是确认它的位置。"
-      },
-      {
-        "k": "高百分比",
-        "v": "他会在崖边拿方块当盾。不要在崖下干等，早点上来。"
-      }
-    ],
     "cautions": [
       "TNT爆破的击飞力很高，中百分比也能被秒。放置的音效和位置一定要盯。",
       "他站上平台之后上强就打不到了。拆台子的判断要放在最优先。",
       "你把他逼到台外，他的回场也会回来，所以绝对不要深追。"
     ],
-    "icon": "icons/steve.png"
+    "icon": "icons/steve.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": "在他放台子之前压上去。他在放置动作中有硬直，这时甩必定命中的招。"
+        },
+        {
+          "k": "中距离",
+          "v": "提防铁块和铁砧的投掷。不要在空中停留，在地面上拉距离。"
+        },
+        {
+          "k": "远距离",
+          "v": "他挖矿的硬直是最大的机会。但放下TNT之后的爆破要注意。"
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": "一边拆台子一边压。舍不得拆的工夫，局势会一口气变差。"
+        },
+        {
+          "k": "中百分比",
+          "v": "吃到爆破基本是秒杀级。TNT一放下，第一优先是确认它的位置。"
+        },
+        {
+          "k": "高百分比",
+          "v": "他会在崖边拿方块当盾。不要在崖下干等，早点上来。"
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "sephiroth",
@@ -4236,42 +5058,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/sephiroth.png"
+    "icon": "icons/sephiroth.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "pyra",
@@ -4287,42 +5119,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/pyra_mythra.png"
+    "icon": "icons/pyra_mythra.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "mythra",
@@ -4338,42 +5180,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/pyra_mythra.png"
+    "icon": "icons/pyra_mythra.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "kazuya",
@@ -4389,42 +5241,52 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/kazuya.png"
+    "icon": "icons/kazuya.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   },
   {
     "id": "sora",
@@ -4440,41 +5302,51 @@ window.SMASH_DATA = [
     },
     "recovery": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
     "combo": {
       "level": "",
-      "note": ""
+      "note": "",
+      "stars": 0,
+      "rank": "",
+      "rankColor": "green"
     },
-    "ranges": [
-      {
-        "k": "近距离",
-        "v": ""
-      },
-      {
-        "k": "中距离",
-        "v": ""
-      },
-      {
-        "k": "远距离",
-        "v": ""
-      }
-    ],
-    "percents": [
-      {
-        "k": "低百分比",
-        "v": ""
-      },
-      {
-        "k": "中百分比",
-        "v": ""
-      },
-      {
-        "k": "高百分比",
-        "v": ""
-      }
-    ],
     "cautions": [],
-    "icon": "icons/sora.png"
+    "icon": "icons/sora.png",
+    "think": {
+      "main": "",
+      "ranges": [
+        {
+          "k": "近距离",
+          "v": ""
+        },
+        {
+          "k": "中距离",
+          "v": ""
+        },
+        {
+          "k": "远距离",
+          "v": ""
+        }
+      ],
+      "percents": [
+        {
+          "k": "低百分比",
+          "v": ""
+        },
+        {
+          "k": "中百分比",
+          "v": ""
+        },
+        {
+          "k": "高百分比",
+          "v": ""
+        }
+      ]
+    },
+    "defenses": []
   }
 ];
