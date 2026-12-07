@@ -18,7 +18,7 @@ window.SMASH_DATA = [
     "name": "马力欧",
     "en": "Mario",
     "py": "maliao",
-    "matchup": "",
+    "matchup": "bad",
     "stars": 0,
     "stage": {
       "pick": [],
