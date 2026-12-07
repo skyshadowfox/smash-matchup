@@ -1,17 +1,15 @@
 /* ============================================================
-   大乱斗 SP 对位笔记 — 数据文件 v2
+   大乱斗 SP 对位笔记 — 数据文件
    共 87 名斗士。
 
+   修改文字有两种办法：
+   1) 在页面上点「编辑」，改完点「保存到浏览器」，再点「导出」下载 data.js 覆盖本文件。
+   2) 直接用记事本打开本文件改，改完刷新网页。
+
    字段说明：
-   matchup    great 大优 / good 优势 / even 五五开 / bad 劣势 / terrible 大劣 / "" 未评
-   stars      棘手度 0~5
-   recovery/combo:
-     stars      星级 0~5
-     rank       自填评级文字
-     rankColor  "green" 或 "red"
-   think      立回思路 { main, ranges[3], percents[3] }
-   defenses   防招（数组，每条一个字符串）
-   icon       图标相对路径
+   matchup  "good" 优势 / "even" 五五开 / "bad" 劣势 / "" 未评
+   stars    棘手度 0~5，0 表示未评
+   icon     角色图标相对路径，留空则不显示
    ============================================================ */
 
 window.SMASH_DATA = [
@@ -20,8 +18,8 @@ window.SMASH_DATA = [
     "name": "马力欧",
     "en": "Mario",
     "py": "maliao",
-    "matchup": "bad",
-    "stars": 0,
+    "matchup": "good",
+    "stars": 3,
     "stage": {
       "pick": [],
       "ban": [],
@@ -30,14 +28,14 @@ window.SMASH_DATA = [
     "recovery": {
       "level": "",
       "note": "",
-      "stars": 0,
+      "stars": 3,
       "rank": "",
       "rankColor": "green"
     },
     "combo": {
       "level": "",
       "note": "",
-      "stars": 0,
+      "stars": 2,
       "rank": "",
       "rankColor": "green"
     },
