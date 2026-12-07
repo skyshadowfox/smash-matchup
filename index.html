@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>魅塔骑士 对位笔记</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <h1>魅塔骑士 对位</h1>
+      <p>大乱斗 SP · 全 87 名斗士</p>
+    </div>
+    <input class="search" id="search" type="text" placeholder="角色名 / 拼音 / 英文" autocomplete="off">
+    <ul class="list" id="list"></ul>
+    <footer>
+      <div id="progress">已整理 0 / 0</div>
+      <div class="hint">★ = 棘手度</div>
+    </footer>
+  </aside>
+
+  <main class="main">
+    <div class="toolbar">
+      <button class="btn" id="btnEdit">编辑</button>
+      <button class="btn primary" id="btnSave" style="display:none;">保存</button>
+      <button class="btn" id="btnAdd" style="display:none;">+ 注意事项</button>
+      <span class="spacer"></span>
+      <button class="btn ghost" id="btnExport">导出 data.js</button>
+      <button class="btn ghost" id="btnReset">清除改动</button>
+    </div>
+    <div id="flash" class="flash"></div>
+    <div id="main"></div>
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
