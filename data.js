@@ -79,8 +79,8 @@ window.SMASH_DATA = [
     "name": "咚奇刚",
     "en": "Donkey Kong",
     "py": "dongqigang",
-    "matchup": "",
-    "stars": 0,
+    "matchup": "great",
+    "stars": 1,
     "stage": {
       "pick": [],
       "ban": [],
@@ -89,14 +89,14 @@ window.SMASH_DATA = [
     "recovery": {
       "level": "",
       "note": "",
-      "stars": 0,
+      "stars": 2,
       "rank": "",
       "rankColor": "green"
     },
     "combo": {
       "level": "",
       "note": "",
-      "stars": 0,
+      "stars": 1,
       "rank": "",
       "rankColor": "green"
     },
